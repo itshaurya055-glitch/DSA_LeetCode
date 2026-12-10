@@ -6,12 +6,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0001-two-sum) |
 | [0189-rotate-array](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -26,4 +28,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
