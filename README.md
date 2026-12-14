@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0268-missing-number) |
@@ -33,12 +34,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0125-valid-palindrome) |
 | [1021-remove-outermost-parentheses](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/itshaurya055-glitch/DSA_LeetCode/tree/master/0268-missing-number) |
