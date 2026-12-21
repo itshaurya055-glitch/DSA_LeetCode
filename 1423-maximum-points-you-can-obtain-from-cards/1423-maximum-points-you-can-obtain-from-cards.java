@@ -1,18 +1,16 @@
 class Solution {
-    public int maxScore(int[] cardScore, int k) {
-        //your code goes here
+    public int maxScore(int[] cardPoints, int k) {
         int sum = 0;
         for(int i = 0; i < k; i++){
-            sum = sum + cardScore[i];
+            sum = sum + cardPoints[i];
         }
+        int right = cardPoints.length - 1;
         int maxSum = sum;
-        int right = cardScore.length -1;
-        for(int i = k -1; i >= 0; i--){
-            sum = sum - cardScore[i];
-            sum = sum + cardScore[right];
+        for(int i = k-1; i >=0; i--){
+            sum = sum - cardPoints[i];
+            sum = sum + cardPoints[right];
             right--;
             maxSum = Math.max(maxSum, sum);
-
         }
         return maxSum;
     }
